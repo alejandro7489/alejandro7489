@@ -4,7 +4,7 @@
 
 Estudio en la Universidad La Salle de Arequipa. Busco prácticas, puestos junior y proyectos por encargo en desarrollo de software. Trabajo con Python y OpenCV para analizar video, con Flutter y Firebase para aplicaciones móviles y con C++ para almacenamiento de datos. [Hablemos en LinkedIn](https://www.linkedin.com/in/fernando-alejandro-lizarraga-barrios-88ba53173/)
 
-**Con el equipo Void gané el primer puesto en la Hackatón Internacional de la Red La Salle 2026.** El premio de US$700 fue para el equipo. En el reto de innovación portuaria de TISUR trabajé en **NexGull**, el asistente que permite consultar las reglas de operación en lenguaje natural y revisar los documentos que sustentan cada respuesta. [Convocatoria de la universidad](https://www.ulasalle.edu.pe/codigo-con-proposito-hackaton-internacional-de-la-red-la-salle/)
+**Con el equipo Void gané el primer puesto en la Hackatón Internacional de la Red La Salle 2026.** El premio de US$700 fue para el equipo. Para el reto de innovación portuaria de TISUR desarrollamos [NexPort](https://nexport-three.vercel.app/), una aplicación que asigna los jornales a cada nave y explica cómo se calculó su costo. Mi aporte fue **NexGull**, el asistente que permite consultar las reglas de operación en lenguaje natural y revisar los documentos que sustentan cada respuesta. [Convocatoria de la universidad](https://www.ulasalle.edu.pe/codigo-con-proposito-hackaton-internacional-de-la-red-la-salle/)
 
 ## Proyectos que puedes explorar
 
